@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "95bd22244cb085e204808e65",
+  "owner": "vwd3ggpu",
+  "repo": "page-c15d70d0f1bc8ec8d26e47f6",
+  "title": "松果云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c15d70d0f1bc8ec8d26e47f6",
+      "a": "松果云",
+      "b": "稳定全球clash加速器",
+      "entity": "松果云",
+      "brand": "松果云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "331c41588a2abb04f85e9dd1a8786147e95fb12917de645e8d1f2e0760c78b18",
+      "content": {
+        "primary_entity": "松果云",
+        "keyword1": "松果云",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按 Windows、macOS、iOS、Android 与路由器选择客户端，查看各自订阅导入方式。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "根据设备数量与每月流量挑好套餐，按客户端说明导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐再配置订阅",
+          "AI_DESCRIPTION": "，覆盖基础版、旗舰版与团队版三档，分别提供 100GB、300GB 和 1000GB 每月流量，设备同时在线数从 3 台到 20 台不等，均支持按年付。旗舰版含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版提供 VIP 专属高带宽节点与企业定制路由。客户端按 Windows、macOS、iOS、Android 和路由器分别配置，订阅导入后即可使用。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与订阅周期三个角度快速判断适合的档位。",
+          "AI_FEATURES_TITLE": "选择前先看这三项",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量支持 3 台设备，适合轻度使用；旗舰版每月 300GB 与 5 台设备，覆盖日常多端场景；团队版每月 1000GB 与 20 台设备，适合小型团队共用。",
+          "AI_FEATURE_TEXT_2": "手机、平板与电脑可按同时在线数量分配；如果家里有路由器或电视盒子，建议把设备数算进去，避免超出当前档位限制。",
+          "AI_FEATURE_TEXT_3": "三档均提供按年付价格，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用比按月付费更省。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选档",
+          "AI_FEATURE_TITLE_2": "确认同时在线设备",
+          "AI_FEATURE_TITLE_3": "比较月付与年付",
+          "AI_GUIDE_INTRO": "从选服务到完成订阅配置，按三步走可以快速用上松果云。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "松果云提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，设备同时在线数从 3 台到 20 台。旗舰版含 IPLC 专线游戏加速优化，团队版支持企业定制路由。选择档位后按对应客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "三档订阅按需选择",
+          "AI_HIGHLIGHT_1": "旗舰版带 IPLC 专线加速",
+          "AI_HIGHLIGHT_2": "年付低至约 ¥150 起",
+          "AI_HIGHLIGHT_3": "多设备同时在线",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版适合多设备日常，团队版面向多人共用。三档均标注月付与年付价格，按流量和设备数对照即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版和团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认同时在线设备数和流量额度是否够用。",
+          "AI_STEP_TEXT_3": "按 Windows、macOS、iOS、Android 或路由器对应的客户端文档导入订阅并连接。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "松果云订阅选档指南",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备。轻度使用选基础版，多设备或需要专线选旗舰版，小团队协作选团队版。",
+          "AI_FAQ_ANSWER_2": "同一账号在套餐允许的设备数量内可以同时在线，基础版 3 台、旗舰版 5 台、团队版 20 台。超出数量时，可先下线不使用的设备再连接新设备。",
+          "AI_FAQ_ANSWER_3": "可以。选购套餐后，客户端里导入订阅地址即可开始使用，具体步骤参考对应客户端的配置说明。手机、电脑与路由器端分别有各自的操作方式。",
+          "AI_FAQ_ANSWER_4": "手机端通常按系统选择对应客户端，电脑端按 Windows 或 macOS 选择，路由器端需要手动配置订阅。先确认设备系统，再进入客户端列表查看匹配项。",
+          "AI_FAQ_ANSWER_5": "切换节点一般在客户端内选择线路后重新连接即可。旗舰版与团队版包含更高带宽或专线节点，基础版使用普通线路节点池，可按需在套餐内切换。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "松果云不同套餐之间有什么区别？",
+          "AI_FAQ_QUESTION_2": "一个账号可以几台设备同时使用？",
+          "AI_FAQ_QUESTION_3": "购买套餐后如何开始使用？",
+          "AI_FAQ_QUESTION_4": "不同设备应该选哪个客户端？",
+          "AI_FAQ_QUESTION_5": "如何切换节点或线路？",
+          "AI_FAQ_TITLE": "套餐与使用问答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "heala.cn",
+    "host": "heala.cn"
+  },
+  "file_hashes": {
+    "index.html": "9b69fbf9433260925272e11515f293abb09b1976ce1ea8ac844096fa90533b29",
+    "sitemap.xml": "65dec4887ba168f01477837d92234d47a4be1180f7724a72e29678f6eae5e67d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "27e88e03ba0ea53a7aa4fa9457372d956d5210a1871aadb4dead200b38ebe70d",
+    "robots.txt": "d1217bfa533531a8d39b8f4fff3027570273e717eab124b0907c6690df6a605f",
+    "f24ee623e40699df3698d4b1a93ff2b6.txt": "a6ac81e318246399eb0826ad557354f4e8c7c26c61fd2b7d8b2520b660deb3b8"
+  },
+  "revision": "a007391b97bf80b461bcd0fdc14f47480d1d49c50294f03938488434edcda2e0"
+}
